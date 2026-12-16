@@ -1,0 +1,10 @@
+/data/
+/runs/
+/adapter/
+/.conda/
+/.venv/
+__pycache__/
+*.csv
+*.zip
+*.safetensors
+*.pt
